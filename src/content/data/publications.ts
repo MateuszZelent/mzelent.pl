@@ -1118,26 +1118,22 @@ export const publicationsData: Publication[] = [
       "https://scholar.google.pl/citations?view_op=view_citation&hl=en&user=XkzMx4IAAAAJ&pagesize=100&citation_for_view=XkzMx4IAAAAJ:g5m5HwL7SMYC",
   },
   {
-    id: "chen-2020-chiral-magnonics-reprogra",
-    title: "Chiral Magnonics: Reprogrammable Nanoscale Spin Wave Networks Based on Chiral Domain Walls",
-    authors: ["J. Chen", "J. Hu", "H. Yu", "M. Zelent"],
-    year: 2020,
-    journal: "arXiv preprint arXiv:2511.22284, 2025",
-    volume: null,
-    issue: null,
-    pages: null,
-    doi: "10.2139/ssrn.3548989",
-    doiUrl: "https://doi.org/10.2139/ssrn.3548989",
+    id: "pastukh-2025-hybrid-structure-magnonics",
+    title:
+      "Hybrid structure with a ferromagnetic film and an array of magnetic molecules for deep-nanoscale reprogrammable magnonics",
+    authors: ["Oleksandr Pastukh", "Piotr Graczyk", "Mateusz Zelent", "Lukasz Laskowski", "Maciej Krawczyk"],
+    year: 2025,
+    journal: "arXiv preprint",
+    doi: "10.48550/arXiv.2511.22284",
+    doiUrl: "https://doi.org/10.48550/arXiv.2511.22284",
     abstract:
-      "Investigation of chiral magnonics: reprogrammable nanoscale spin wave networks based on chiral domain walls exploring fundamental spin excitation dynamics and topological magnetic configurations in nanoscale structures, published in arXiv preprint arXiv:2511.22284, 2025 (2020).",
-    keywords: ["Spin Waves", "Magnonics", "Chiral Magnetism"],
+      "Micromagnetic simulations show tunable spin-wave transmission gaps arising from resonant coupling to an array of magnetic molecules on a ferromagnetic film.",
+    keywords: ["Spin Waves", "Magnonics", "Magnetic Molecules"],
     featured: false,
     openAccess: true,
+    arxivId: "2511.22284",
     bibtex:
-      "@article{chen-2020-chiral-magnonics-reprogra,\n  title = {Chiral Magnonics: Reprogrammable Nanoscale Spin Wave Networks Based on Chiral Domain Walls},\n  author = {J. Chen and J. Hu and H. Yu and M. Zelent},\n  journal = {arXiv preprint arXiv:2511.22284, 2025},\n  year = {2020},\n  doi = {10.2139/ssrn.3548989}\n}",
-    citations: 0,
-    scholarUrl:
-      "https://scholar.google.pl/citations?view_op=view_citation&hl=en&user=XkzMx4IAAAAJ&pagesize=100&citation_for_view=XkzMx4IAAAAJ:35N4QoGY0k4C",
+      "@misc{pastukh-2025-hybrid-structure-magnonics,\n  title = {Hybrid structure with a ferromagnetic film and an array of magnetic molecules for deep-nanoscale reprogrammable magnonics},\n  author = {Oleksandr Pastukh and Piotr Graczyk and Mateusz Zelent and Lukasz Laskowski and Maciej Krawczyk},\n  year = {2025},\n  eprint = {2511.22284},\n  archivePrefix = {arXiv},\n  primaryClass = {cond-mat.mes-hall},\n  doi = {10.48550/arXiv.2511.22284}\n}",
   },
   {
     id: "pal-2014-optically-induced-spin-wa",
